@@ -1,0 +1,9 @@
+{
+  "name": "occs-web",
+  "version": "1.0.0",
+  "description": "Subdomain takeover PoC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
